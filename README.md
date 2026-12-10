@@ -1,25 +1,19 @@
-# Nocturne Residence
+# Nocturne Residence — Shikimori theme
 
-A modular Shikimori profile theme for profile **642148**. The project keeps Shikimori's native document flow and styles existing profile components rather than replacing them with a fabricated layout.
+The current editable modular source is included in `releases/nocturne-residence-v2-source.zip`.
 
-## Structure
-- `assets/background/residence-wallpaper.jpg` — hosted background asset.
-- `assets/avatar/profile-avatar.png` — avatar source asset.
-- `css/` — ordered theme modules.
-- `dist/nocturne-residence.shikimori.css` — installable single-file stylesheet.
-- `scripts/build.py` — deterministic bundle builder.
-- `docs/` — selector map, build and test notes.
-
-## Build
-```bash
-python3 scripts/build.py
-```
+## Release v2
+- Profile layout is rebuilt from the inspected DOM order: history, brief, mobile actions, info.
+- Uses the existing approved wallpaper and avatar already stored in `assets/background/residence-wallpaper.jpg` and `assets/avatar/profile-avatar.png`.
+- CSS modules, build script, metadata JSON, validation JSON, and install-ready CSS bundle are in the release archive.
+- Asset URLs in the install bundle point to this repository's `nocturne-rebuild` branch. Do not rename or move the asset files without rebuilding the bundle.
 
 ## Install
-1. Upload the avatar through Shikimori's normal profile settings.
-2. Paste the contents of `dist/nocturne-residence.shikimori.css` into custom CSS.
-3. Disable older Nocturne styles first.
-4. Test desktop and mobile before treating the theme as finished.
+1. Download and extract the v2 source archive.
+2. Keep the existing `assets/` directory from this repository beside the extracted project files.
+3. Disable older Nocturne CSS on Shikimori.
+4. Paste `dist/nocturne-residence.shikimori.css` into custom CSS.
+5. Hard-refresh and verify desktop profile, anime list, manga list, and mobile layouts.
 
-## Important
-The repository is source-first. A successful CSS parse does not prove a live Shikimori render. Layout changes are deliberately conservative until verified against the live DOM. No JavaScript injection is required for the current design.
+## Verification
+Source JSON and CSS build checks pass. Live rendering on Shikimori has not yet been verified; see `validation/checklist.json`.
