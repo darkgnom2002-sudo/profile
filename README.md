@@ -1,19 +1,21 @@
 # Nocturne Residence — Shikimori theme
 
-The current editable modular source is included in `releases/nocturne-residence-v2-source.zip`.
-
 ## Release v2
-- Profile layout is rebuilt from the inspected DOM order: history, brief, mobile actions, info.
-- Uses the existing approved wallpaper and avatar already stored in `assets/background/residence-wallpaper.jpg` and `assets/avatar/profile-avatar.png`.
-- CSS modules, build script, metadata JSON, validation JSON, and install-ready CSS bundle are in the release archive.
-- Asset URLs in the install bundle point to this repository's `nocturne-rebuild` branch. Do not rename or move the asset files without rebuilding the bundle.
+The v2 source and install bundle are published under `releases/`:
+- `nocturne-residence-v2-source.tar.xz` — CSS modules, build script, theme metadata, DOM map, validation checklist, and documentation.
+- `nocturne-residence-v2-dist.tar.xz` — ready-to-paste compiled stylesheet at `dist/nocturne-residence.shikimori.css`.
+
+Extract both archives into the same project directory. Keep the existing `assets/` directory in this repository unchanged: the stylesheet references the approved wallpaper and avatar at:
+- `assets/background/residence-wallpaper.jpg`
+- `assets/avatar/profile-avatar.png`
+
+The compiled stylesheet uses absolute raw GitHub URLs on the `nocturne-rebuild` branch. Do not rename or move those assets without rebuilding the bundle.
 
 ## Install
-1. Download and extract the v2 source archive.
-2. Keep the existing `assets/` directory from this repository beside the extracted project files.
-3. Disable older Nocturne CSS on Shikimori.
-4. Paste `dist/nocturne-residence.shikimori.css` into custom CSS.
-5. Hard-refresh and verify desktop profile, anime list, manga list, and mobile layouts.
+1. Download both release archives and extract them into the repository/project root.
+2. Disable older Nocturne CSS on Shikimori to avoid cascading conflicts.
+3. Paste `dist/nocturne-residence.shikimori.css` into custom CSS.
+4. Hard-refresh and inspect the profile, anime list, manga list, and mobile layouts.
 
-## Verification
-Source JSON and CSS build checks pass. Live rendering on Shikimori has not yet been verified; see `validation/checklist.json`.
+## Verification status
+JSON parsing and CSS bundle checks pass. The profile grid is based on the supplied DOM snapshot. Live Shikimori rendering and list-route selector behavior have not yet been verified; see `validation/checklist.json`.
