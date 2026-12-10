@@ -1,0 +1,35 @@
+/* Profile content blocks */
+.p-profiles-show .profile-content { color: var(--nr-text); }
+.p-profiles-show .profile-content .block,
+.p-profiles-show .profile-content .b-block,
+.p-profiles-show .profile-content .cc-2.block {
+  color: var(--nr-text);
+  background: rgba(15,10,14,.91);
+  border: 1px solid rgba(193,139,157,.22);
+  box-shadow: 0 10px 26px rgba(0,0,0,.18);
+}
+.p-profiles-show .profile-content .activity .title,
+.p-profiles-show .profile-content .lifetime .label,
+.p-profiles-show .profile-content .lifetime .value { color: var(--nr-text); }
+.p-profiles-show .profile-content .activity .graph .bar,
+.p-profiles-show .profile-content .activity .graph .bar-container .bar {
+  background: linear-gradient(180deg, #dfbdc9, #76243e);
+  border-color: #b66e85;
+}
+.p-profiles-show .profile-content .cc-favourites .image-cutter,
+.p-profiles-show .profile-content .cc-favourites .image-cutter img {
+  border: 1px solid rgba(193,139,157,.35);
+}
+.p-profiles-show .profile-content .cc-favourites .c-column {
+  transition: transform .2s ease, filter .2s ease;
+}
+.p-profiles-show .profile-content .cc-favourites .c-column:hover {
+  transform: translateY(-4px);
+  filter: drop-shadow(0 6px 9px rgba(0,0,0,.48));
+}
+.p-profiles-show .achievements {
+  background: rgba(15,10,14,.91);
+  border: 1px solid rgba(193,139,157,.22);
+}
+.p-profiles-show .achievements .header .title { color: var(--nr-text); }
+.p-profiles-show .achievements img { border: 1px solid rgba(193,139,157,.26); }

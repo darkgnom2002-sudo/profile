@@ -1,0 +1,22 @@
+/* Inputs, buttons, dialogs */
+input, textarea, select, .b-input, .b-input input, .b-input textarea {
+  color: var(--nr-text);
+  background: #100a10;
+  border: 1px solid rgba(193,139,157,.34);
+}
+.b-button, button, input[type="submit"], .b-link_button {
+  color: #f5e8ed;
+  background: linear-gradient(135deg, #7a2943, #32121f);
+  border: 1px solid rgba(193,139,157,.48);
+  border-radius: 3px;
+  transition: filter .2s ease, box-shadow .2s ease;
+}
+.b-button:hover, button:hover, input[type="submit"]:hover, .b-link_button:hover {
+  filter: brightness(1.13);
+  box-shadow: 0 0 13px rgba(193,139,157,.2);
+}
+.tooltip, .b-tooltip, .ui-dialog, .ui-menu {
+  color: var(--nr-text);
+  background: #100a10;
+  border: 1px solid var(--nr-line);
+}

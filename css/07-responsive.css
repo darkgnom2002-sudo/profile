@@ -1,0 +1,25 @@
+/* Responsive adjustments */
+@media (max-width: 1023px) {
+  body { background-attachment: scroll; background-position: center 42px; background-size: auto 650px; }
+  .l-page { border-left: 0; border-right: 0; }
+  .p-profiles-show .profile-head[data-user-id="642148"] { padding-top: 185px; }
+  .p-profiles-show .profile-head[data-user-id="642148"]::before { height: 225px; }
+  .p-profiles-show .profile-head .c-brief { align-items: center; gap: 14px; }
+  .p-profiles-show .profile-head .c-brief .avatar {
+    flex-basis: 112px; width: 112px; height: 112px;
+  }
+  .p-profiles-show .profile-head .c-brief header.head { padding: 9px 11px; }
+  .p-profiles-show .profile-head .c-brief header.head h1 { font-size: 22px; }
+}
+@media (max-width: 600px) {
+  .p-profiles-show .profile-head[data-user-id="642148"] { padding-top: 155px; }
+  .p-profiles-show .profile-head .c-brief { align-items: flex-start; gap: 10px; }
+  .p-profiles-show .profile-head .c-brief .avatar {
+    flex-basis: 84px; width: 84px; height: 84px; padding: 3px;
+  }
+  .p-profiles-show .profile-head .c-brief header.head h1 { font-size: 18px; }
+  .p-profiles-show .profile-head .c-info { padding: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto; transition-duration: .01ms; animation-duration: .01ms; }
+}
