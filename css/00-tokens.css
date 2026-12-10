@@ -1,0 +1,22 @@
+/* Nocturne Residence — palette and asset tokens */
+:root {
+  color-scheme: dark;
+  --nr-ink: #09070a;
+  --nr-panel: rgba(15, 10, 14, .94);
+  --nr-panel-raised: rgba(25, 14, 21, .97);
+  --nr-wine: #74243e;
+  --nr-wine-deep: #32121f;
+  --nr-rose: #bd8292;
+  --nr-rose-pale: #ead5dc;
+  --nr-text: #eadde2;
+  --nr-muted: #b7a3ac;
+  --nr-line: rgba(193, 139, 157, .30);
+  --nr-wallpaper: url("https://raw.githubusercontent.com/darkgnom2002-sudo/profile/nocturne-rebuild/assets/background/residence-wallpaper.jpg");
+  --link-color: #dfb4c2;
+  --link-hover-color: #fff0f4;
+  --link-active-color: #c18b9d;
+  --icon-color: #d7b4c0;
+  --headline-background-color: rgba(35, 17, 28, .96);
+  --headline-border-color: var(--nr-line);
+  --headline-color: var(--nr-text);
+}
