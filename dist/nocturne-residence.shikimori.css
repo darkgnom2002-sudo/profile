@@ -12,7 +12,7 @@
  --headline-background-color:rgba(43,14,29,.94);--headline-border-color:var(--nr-line);--headline-color:var(--nr-pale);
 }
 html{min-height:100%;background:var(--nr-bg)}
-body{min-height:100vh;color:var(--nr-text);background:linear-gradient(180deg,rgba(5,3,6,.2),rgba(7,3,7,.42)),var(--nr-wallpaper) center top/cover fixed no-repeat,var(--nr-bg)}
+body{min-height:100vh;color:var(--nr-text);background-color:var(--nr-bg);background-image:linear-gradient(180deg,rgba(5,3,6,.2),rgba(7,3,7,.42)),var(--nr-wallpaper);background-position:center top;background-size:cover;background-attachment:fixed;background-repeat:no-repeat}
 .l-page{color:var(--nr-text);background:linear-gradient(180deg,rgba(10,6,10,.94),rgba(9,5,9,.975));border-inline:1px solid rgba(195,126,151,.15);box-shadow:0 0 64px #0008}
 .l-content,.l-container,.l-page>.container{color:var(--nr-text)}
 a,.b-link{color:var(--link-color);transition:color .18s,text-shadow .18s}
