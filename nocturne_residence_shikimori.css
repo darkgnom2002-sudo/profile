@@ -1,0 +1,329 @@
+/*
+  NOCTURNE RESIDENCE — Shikimori profile theme
+  Paste direct HTTPS image URLs in the two marked locations.
+  This file uses native Shikimori selectors and no external theme imports.
+*/
+
+@media { }
+
+
+:root {
+  --nm-bg: #09070a;
+  --nm-panel: rgba(13, 9, 13, 0.96);
+  --nm-panel-soft: rgba(20, 12, 17, 0.94);
+  --nm-text: #e8dfe2;
+  --nm-muted: #b19da5;
+  --nm-red: #8d263e;
+  --nm-red-bright: #bd7184;
+  --nm-border: rgba(178, 126, 145, 0.34);
+  --nm-wallpaper: url("PASTE_WALLPAPER_DIRECT_URL_HERE");
+
+  --link-color: #d7b5c0;
+  --link-hover-color: #fff0f3;
+  --link-active-color: #bd7184;
+  --icon-color: #c8aab4;
+
+  --headline-background-color: rgba(27, 14, 21, 0.96);
+  --headline-border-color: rgba(178, 126, 145, 0.34);
+  --headline-color: #eadde2;
+
+  --font-size-base-desktop: 13px;
+  --font-size-base-mobile: 13px;
+}
+
+/* Global wallpaper and solid readable content surface */
+body {
+  background: #09070a var(--nm-wallpaper) center top / cover fixed no-repeat !important;
+  color: var(--nm-text) !important;
+}
+
+.l-page {
+  background: rgba(10, 7, 10, 0.96) !important;
+  color: var(--nm-text) !important;
+  border-left: 1px solid var(--nm-border);
+  border-right: 1px solid var(--nm-border);
+  box-shadow: 0 0 38px rgba(0, 0, 0, 0.58);
+}
+
+/* Main navigation */
+.l-top_menu-v2 {
+  background: linear-gradient(180deg, #1a1017 0%, #0b080b 100%) !important;
+  color: var(--nm-text) !important;
+  border-bottom: 1px solid var(--nm-border) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.55);
+}
+
+.l-top_menu-v2 .submenu {
+  background: #120b10 !important;
+  border-color: var(--nm-border) !important;
+}
+
+.l-top_menu-v2 .menu-dropdown > span {
+  background: transparent !important;
+}
+
+.l-top_menu-v2 .menu-dropdown.active > span,
+.l-top_menu-v2 .menu-dropdown > span:focus,
+.l-top_menu-v2 .menu-icon:hover {
+  background: rgba(141, 38, 62, 0.28) !important;
+}
+
+.l-top_menu-v2 .global-search input {
+  background: rgba(5, 4, 6, 0.78) !important;
+  color: var(--nm-text) !important;
+  border: 1px solid var(--nm-border) !important;
+}
+
+/* Section headings */
+.headline,
+.midheadline,
+.subheadline {
+  color: var(--nm-text) !important;
+  background: linear-gradient(90deg, rgba(42, 17, 28, 0.96), rgba(17, 10, 15, 0.96)) !important;
+  border-color: var(--nm-border) !important;
+}
+
+/* Profile cover — documented Shikimori profile pseudo-element */
+.p-profiles-show .profile-head[data-user-id="1779225927"] {
+  background: var(--nm-panel) !important;
+  color: var(--nm-text) !important;
+  border: 1px solid var(--nm-border) !important;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.34);
+  overflow: hidden;
+}
+
+.p-profiles-show .profile-head[data-user-id="1779225927"]:before {
+  content: "";
+  display: block;
+  height: 300px;
+  background: var(--nm-wallpaper) no-repeat;
+  background-size: cover;
+  background-position: left 17%;
+  margin: -15px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--nm-border);
+  box-shadow: inset 0 -45px 55px rgba(8, 5, 8, 0.55);
+}
+
+/* Profile avatar remains a real, clickable Shikimori image */
+.p-profiles .profile-head[data-user-id="1779225927"] .c-brief .avatar img {
+  border: 2px solid rgba(189, 113, 132, 0.92);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(9, 6, 9, 0.9), 0 0 18px rgba(141, 38, 62, 0.42);
+  transition: box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+.p-profiles .profile-head[data-user-id="1779225927"] .c-brief .avatar img:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 4px rgba(9, 6, 9, 0.9), 0 0 27px rgba(189, 113, 132, 0.68);
+}
+
+.p-profiles .profile-head .c-brief header h1 {
+  color: #f0e2e7 !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+}
+
+.p-profiles .profile-head .c-brief header .notice {
+  color: var(--nm-muted) !important;
+}
+
+.p-profiles .profile-head .c-brief header .notice a,
+.c-brief .profile-actions > a {
+  color: var(--nm-red-bright) !important;
+}
+
+/* Anime and manga counters */
+.b-stats_bar .title,
+.b-stats_bar .stat_names .stat_name a {
+  color: var(--nm-text) !important;
+}
+
+.b-stats_bar .bar {
+  background: #2b1b23 !important;
+  border: 1px solid rgba(178, 126, 145, 0.22);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.b-stats_bar .bar .first,
+.b-stats_bar .bar .second,
+.b-stats_bar .bar .third {
+  color: #160d12 !important;
+}
+
+.b-stats_bar .bar .first {
+  background: #8d263e !important;
+}
+
+.b-stats_bar .bar .second {
+  background: #b7657b !important;
+}
+
+.b-stats_bar .bar .third {
+  background: #d6b7c1 !important;
+}
+
+/* Profile columns, activity and collections */
+.p-profiles-show .profile-content .cc-2 > .c-column:first-child,
+.p-profiles-show .profile-content .cc-2 > .c-column:last-child,
+.p-profiles-show .profile-content .lifetime,
+.p-profiles-show .profile-content .activity,
+.p-profiles-show .profile-content .cc-2a > .c-column:first-child,
+.p-profiles-show .profile-content .cc-2a > .c-column:last-child,
+.p-profiles-show .profile-content .cc-2 > .c-column:last-child > .block,
+.p-profiles-show .achievements {
+  color: var(--nm-text) !important;
+}
+
+.p-profiles .profile-head .c-history {
+  background: rgba(15, 9, 14, 0.94) !important;
+  border-left: 1px solid var(--nm-border);
+  padding: 10px;
+}
+
+.p-profiles .profile-head .c-history .entry .misc {
+  color: var(--nm-muted) !important;
+}
+
+.p-profiles .profile-head .c-history .entry .title {
+  color: #eadde2 !important;
+}
+
+/* Activity graph */
+.p-profiles-show .profile-content .activity .title {
+  color: var(--nm-text) !important;
+}
+
+.p-profiles-show .profile-content .activity .bar.vertical .line .x_label {
+  color: var(--nm-muted) !important;
+}
+
+.p-profiles-show .profile-content .activity .bar.vertical .line .bar-container .bar {
+  background: linear-gradient(180deg, #d6b7c1, #8d263e) !important;
+}
+
+/* Achievements */
+.p-profiles-show .achievements .header .title {
+  color: #dfc5ce !important;
+}
+
+.p-profiles-show .achievements .b-achievement.is-badge:before {
+  background: rgba(30, 12, 20, 0.72) !important;
+  color: #f3e8ec !important;
+}
+
+/* Anime and manga list page */
+.p-user_rates-index .list-lines .selectable:hover {
+  background: rgba(141, 38, 62, 0.18) !important;
+}
+
+.p-user_rates-index .l-content .order-control,
+.p-user_rates-index .list-lines tr .index {
+  color: var(--nm-muted) !important;
+}
+
+.p-user_rates-index .list-lines tr .name a {
+  color: #e3c2cc !important;
+}
+
+.p-user_rates-index .list-lines tr td .rate-text {
+  color: #c0aeb5 !important;
+}
+
+.p-user_rates-index .list-groups .summary.lines {
+  color: var(--nm-text) !important;
+}
+
+/* Shared panels and controls */
+.block,
+.b-block,
+.b-comment,
+.b-message,
+.b-editable {
+  background-color: var(--nm-panel-soft) !important;
+  border-color: var(--nm-border) !important;
+  color: var(--nm-text) !important;
+}
+
+input,
+textarea,
+select,
+.b-input,
+.b-input input,
+.b-input textarea {
+  background: #100b10 !important;
+  color: var(--nm-text) !important;
+  border: 1px solid var(--nm-border) !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--nm-red-bright) !important;
+  box-shadow: 0 0 0 2px rgba(141, 38, 62, 0.18) !important;
+}
+
+.b-button,
+button,
+input[type="submit"],
+.b-link_button {
+  background: linear-gradient(135deg, #70243a, #35131f) !important;
+  color: #f4e9ed !important;
+  border: 1px solid rgba(189, 113, 132, 0.4) !important;
+  border-radius: 4px !important;
+  transition: filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.b-button:hover,
+button:hover,
+input[type="submit"]:hover,
+.b-link_button:hover {
+  filter: brightness(1.16);
+  box-shadow: 0 0 14px rgba(141, 38, 62, 0.25);
+}
+
+/* Tooltips and pop-up panels */
+.tooltip,
+.b-tooltip,
+.ui-dialog,
+.ui-menu {
+  background: #100b10 !important;
+  color: var(--nm-text) !important;
+  border: 1px solid var(--nm-border) !important;
+}
+
+/* Gentle motion only; no constant movement of page content */
+@keyframes nm-portrait-glow {
+  0%, 100% { box-shadow: 0 0 0 4px rgba(9, 6, 9, 0.9), 0 0 14px rgba(141, 38, 62, 0.25); }
+  50% { box-shadow: 0 0 0 4px rgba(9, 6, 9, 0.9), 0 0 22px rgba(189, 113, 132, 0.45); }
+}
+
+.p-profiles .profile-head[data-user-id="1779225927"] .c-brief .avatar img {
+  animation: nm-portrait-glow 7s ease-in-out infinite;
+}
+
+/* Narrow layouts */
+@media (max-width: 1023px) {
+  body {
+    background-attachment: scroll !important;
+    background-position: center top !important;
+  }
+
+  .l-page {
+    border-left: 0;
+    border-right: 0;
+    box-shadow: none;
+  }
+
+  .p-profiles-show .profile-head[data-user-id="1779225927"]:before {
+    height: 190px;
+    background-position: 18% top;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .p-profiles .profile-head[data-user-id="1779225927"] .c-brief .avatar img {
+    animation: none !important;
+    transition: none !important;
+  }
+}
